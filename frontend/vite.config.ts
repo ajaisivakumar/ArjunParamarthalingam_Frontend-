@@ -12,6 +12,7 @@ export default defineConfig({
         manualChunks: {
           'react-vendor': ['react', 'react-dom', 'react-router-dom'],
           'icons': ['lucide-react'],
+          'portfolio-data': ['./src/data/portfolioFallback.ts'],
         },
       },
     },

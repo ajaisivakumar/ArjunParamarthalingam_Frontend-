@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Footer } from './components/Footer';
+import { IntroVideoOverlay } from './components/IntroVideoOverlay';
 import { LoadingState } from './components/LoadingState';
 import { Navbar } from './components/Navbar';
 import { PortfolioProvider } from './hooks/usePortfolioData';

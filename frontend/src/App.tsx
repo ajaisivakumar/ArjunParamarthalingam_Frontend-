@@ -5,6 +5,10 @@ import { LoadingState } from './components/LoadingState';
 import { Navbar } from './components/Navbar';
 import { PortfolioProvider } from './hooks/usePortfolioData';
 import { HomePage } from './pages/HomePage';
+import { IntroVideoOverlay } from './components/IntroVideoOverlay';
+
+
+
 
 const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const EducationPage = lazy(() =>
@@ -91,6 +95,7 @@ function AppShell() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-text">
+      <IntroVideoOverlay />
       <Navbar />
 
       <main className="flex-1">

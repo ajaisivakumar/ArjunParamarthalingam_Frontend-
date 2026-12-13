@@ -6,8 +6,6 @@ import { LoadingState } from './components/LoadingState';
 import { Navbar } from './components/Navbar';
 import { PortfolioProvider } from './hooks/usePortfolioData';
 import { HomePage } from './pages/HomePage';
-import { IntroVideoOverlay } from './components/IntroVideoOverlay';
-
 
 
 

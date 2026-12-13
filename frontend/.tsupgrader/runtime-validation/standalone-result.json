@@ -1,0 +1,240 @@
+{
+  "planHash": "53c581a057dc24882458257b4fa3f7d47827b7cb92ab04a3b8ae1111896e4035",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-12T21:18:25.8874325Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 50473,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E dr-arjun-portfolio-frontend@2.0.0 typecheck\r\n\u003E tsc --noEmit\r\n\r\n",
+        "durationMs": 8481
+      },
+      {
+        "name": "frontend-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E dr-arjun-portfolio-frontend@2.0.0 build\r\n\u003E tsc -b \u0026\u0026 vite build\r\n\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 1659 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                                           \u001B[39m\u001B[1m\u001B[2m  1.03 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.54 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-400-normal-DMkecbls.woff2    \u001B[39m\u001B[1m\u001B[2m  4.97 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-600-normal-Cc8MFFhd.woff2    \u001B[39m\u001B[1m\u001B[2m  5.10 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-700-normal-DlLaEgI2.woff2    \u001B[39m\u001B[1m\u001B[2m  5.10 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-500-normal-DOriooB6.woff2    \u001B[39m\u001B[1m\u001B[2m  5.11 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-400-normal-DGGRlc-M.woff2     \u001B[39m\u001B[1m\u001B[2m  5.26 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-500-normal-C4iEst2y.woff2     \u001B[39m\u001B[1m\u001B[2m  5.43 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-600-normal-DRtmH8MT.woff2     \u001B[39m\u001B[1m\u001B[2m  5.43 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-700-normal-qfdV9bQt.woff2     \u001B[39m\u001B[1m\u001B[2m  5.44 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-400-normal-Bbgyi5SW.woff     \u001B[39m\u001B[1m\u001B[2m  6.50 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-500-normal-mJboJaSs.woff     \u001B[39m\u001B[1m\u001B[2m  6.60 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-700-normal-BZaoP0fm.woff     \u001B[39m\u001B[1m\u001B[2m  6.63 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-vietnamese-600-normal-BuLX-rYi.woff     \u001B[39m\u001B[1m\u001B[2m  6.64 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-400-normal-KugGGMne.woff      \u001B[39m\u001B[1m\u001B[2m  7.06 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-500-normal-2j5mBUwD.woff      \u001B[39m\u001B[1m\u001B[2m  7.19 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-600-normal-B8X0CLgF.woff      \u001B[39m\u001B[1m\u001B[2m  7.21 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-ext-700-normal-BoQ6DsYi.woff      \u001B[39m\u001B[1m\u001B[2m  7.22 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-400-normal-obahsSVq.woff2      \u001B[39m\u001B[1m\u001B[2m  7.71 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-400-normal-B4URO6DV.woff2         \u001B[39m\u001B[1m\u001B[2m  7.78 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-500-normal-BasfLYem.woff2      \u001B[39m\u001B[1m\u001B[2m  7.90 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-700-normal-CjBOestx.woff2      \u001B[39m\u001B[1m\u001B[2m  7.90 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-500-normal-BIZE56-Y.woff2         \u001B[39m\u001B[1m\u001B[2m  7.92 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-700-normal-C3JjAnD8.woff2         \u001B[39m\u001B[1m\u001B[2m  7.92 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-600-normal-plRanbMR.woff2         \u001B[39m\u001B[1m\u001B[2m  7.94 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-600-normal-CWCymEST.woff2      \u001B[39m\u001B[1m\u001B[2m  7.97 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-400-normal-HOLc17fK.woff       \u001B[39m\u001B[1m\u001B[2m  9.78 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-700-normal-DrXBdSj3.woff       \u001B[39m\u001B[1m\u001B[2m  9.91 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-400-normal-q2sYcFCs.woff          \u001B[39m\u001B[1m\u001B[2m  9.92 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-600-normal-4D_pXhcN.woff       \u001B[39m\u001B[1m\u001B[2m  9.94 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-500-normal-CxZf_p3X.woff       \u001B[39m\u001B[1m\u001B[2m  9.94 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-500-normal-Xzm54t5V.woff          \u001B[39m\u001B[1m\u001B[2m  9.98 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-700-normal-BUv2fZ6O.woff          \u001B[39m\u001B[1m\u001B[2m  9.98 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-greek-600-normal-BZpKdvQh.woff          \u001B[39m\u001B[1m\u001B[2m 10.03 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[32massets/inter-cyrillic-\n\u2026[truncated]",
+        "durationMs": 18912
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E dr-arjun-portfolio-frontend@2.0.0 test\r\n\u003E vitest run src/utils/imageFallback.test.ts\r\n\r\n\r\n RUN  v5.1.2 C:/Users/Ajai/Downloads/ArjunSirPortfolio_Project/frontend\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  2 passed (2)\r\n   Start at  02:48:18\r\n   Duration  848ms (transform 50%, import 35%, tests 8%, worker 7%)\r\n\r\n",
+        "durationMs": 4027,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "homepage-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EDr. P. Arjun \u2014 Academic \u0026 Research Portfolio\u003C/title\u003E\n    \u003Cmeta\n      name=\u0022description\u0022\n      content=\u0022Academic and research portfolio of Dr. P. Arjun, Assistant Professor (Selection Grade), Department of Computer Science and Engineering, University College of Engineering Villupuram.\u0022\n    /\u003E\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#FFFFFF\u0022 /\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/png\u0022 sizes=\u0022512x512\u0022 href=\u0022/favicon-arjun.png\u0022 /\u003E\n    \u003Clink rel=\u0022apple-touch-icon\u0022 href=\u0022/favicon-arjun.png\u0022 /\u003E\n    \u003Cscript type=\u0022module\u0022 crossorigin src=\u0022/assets/index-DqsCBAYK.js\u0022\u003E\u003C/script\u003E\n    \u003Clink rel=\u0022modulepreload\u0022 crossorigin href=\u0022/assets/react-vendor-BfyeohKo.js\u0022\u003E\n    \u003Clink rel=\u0022modulepreload\u0022 crossorigin href=\u0022/assets/icons-3TxtDVO0.js\u0022\u003E\n    \u003Clink rel=\u0022stylesheet\u0022 crossorigin href=\u0022/assets/index-CReJi2N6.css\u0022\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E dr-arjun-portfolio-frontend@2.0.0 preview\r\n\u003E vite preview --host 127.0.0.1 --port 4174 --strictPort\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m4174\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 4576
+      },
+      {
+        "name": "public-route-refresh-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EDr. P. Arjun \u2014 Academic \u0026 Research Portfolio\u003C/title\u003E\n    \u003Cmeta\n      name=\u0022description\u0022\n      content=\u0022Academic and research portfolio of Dr. P. Arjun, Assistant Professor (Selection Grade), Department of Computer Science and Engineering, University College of Engineering Villupuram.\u0022\n    /\u003E\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#FFFFFF\u0022 /\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/png\u0022 sizes=\u0022512x512\u0022 href=\u0022/favicon-arjun.png\u0022 /\u003E\n    \u003Clink rel=\u0022apple-touch-icon\u0022 href=\u0022/favicon-arjun.png\u0022 /\u003E\n    \u003Cscript type=\u0022module\u0022 crossorigin src=\u0022/assets/index-DqsCBAYK.js\u0022\u003E\u003C/script\u003E\n    \u003Clink rel=\u0022modulepreload\u0022 crossorigin href=\u0022/assets/react-vendor-BfyeohKo.js\u0022\u003E\n    \u003Clink rel=\u0022modulepreload\u0022 crossorigin href=\u0022/assets/icons-3TxtDVO0.js\u0022\u003E\n    \u003Clink rel=\u0022stylesheet\u0022 crossorigin href=\u0022/assets/index-CReJi2N6.css\u0022\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E dr-arjun-portfolio-frontend@2.0.0 preview\r\n\u003E vite preview --host 127.0.0.1 --port 4175 --strictPort\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m4175\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 2118
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 20684,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-typecheck",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "typecheck"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 22996,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "frontend-production-build",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 9580,
+          "Completed": true,
+          "ProcessesObserved": 13,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 14060,
+          "Completed": true,
+          "ProcessesObserved": 14,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "homepage-serves",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "preview",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4174",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 33944,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      },
+      {
+        "source": "public-route-refresh-serves",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "preview",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "4175",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\Ajai\\Downloads\\ArjunSirPortfolio_Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\nvm4w\\nodejs\\node.EXE",
+        "nodeVersion": "v24.22.3",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\nvm4w\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.19.1",
+        "cleanup": {
+          "RootProcessId": 24012,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
